@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1> Weather Dashboard</h1>
+
+    <div class="search-box">
+      <input type="text" id="cityInput" placeholder="Enter city (e.g. Paris,fr)">
+      <button onclick="getWeather()">Search</button>
+    </div>
+
+    <div id="weatherResult" class="card">
+      <p>Loading your location weather...</p>
+    </div>
+
+    <h2>📅 5-Day Forecast</h2>
+    <div id="forecast" class="forecast-container"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+git <div class="dropdown open">
+    <a
+        class="btn btn-secondary dropdown-toggle"
+        type="button"
+        id="triggerId"
+        data-bs-toggle="dropdown"
+        aria-haspopup="true"
+        aria-expanded="false"
+    >
+        Dropdown Anchor
+    </a>
+    <div class="dropdown-menu" aria-labelledby="triggerId">
+        <a class="dropdown-item" href="#">Action</a>
+        <a class="dropdown-item disabled" href="#">Disabled action</a>
+    </div>
+</div>
